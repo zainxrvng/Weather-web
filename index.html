@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>weather app</title>
+    <link rel="stylesheet" href="output.css" />
+  </head>
+  <body class="bg-[#222] font-mono text-white bg-[linear-gradient(-225deg,#20E2D7_0%,#F9FEA5_100%)]">
+    <div
+      class="card w-[90%] max-w-[470px] bg-[linear-gradient(to_right,#00dbde_0%,#fc00ff_100%)] mt-[100px] mb-0 mr-auto ml-auto rounded-2xl py-[40px] px-[35px] text-center"
+    >
+      <div class="search w-[100%] flex items-center justify-between">
+        <input
+          type="search"
+          placeholder="enter a city name"
+          spellcheck="false"
+          class="border-0 outline-0 bg-[#ebfffc] text-[#555] py-[10px] px-[25px] h-16 flex-1 mr-4 text-[18px] rounded-3xl"
+        />
+        <button
+          class="border-0 outline-0 bg-[#ebfffc] rounded-[50%] w-[60px] h-[60px] cursor-pointer align-middle flex items-center justify-center"
+        >
+          <img src="images/search.png" alt="search-icon" class="w-4" />
+        </button>
+      </div>
+      <div class="error text-left ml-2.5 text-[14px] mt-2.5 hidden" >
+        <p>Invaild City Name</p>
+      </div>
+      <div class="weather hidden">
+        <img src="images/rain.png" alt="rainpic" class="weather-icon w-[170px] mt-8 mx-auto" />
+        <h1 class="temprature text-[80px] font-medium mx-auto">22°c</h1>
+        <h2 class="city text-[45px] font-normal mt-[-10px] mx-auto">karachi</h2>
+        <div class="details flex items-center justify-between px-5 py-0 mt-13 flex-wrap">
+          <div class="col flex items-center text-left">
+            <img src="images/humidity.png" alt="humidity" class="w-12 mr-2.5"/>
+            <div>
+              <p class="humidty text-[28px] mt-1.5">50%</p>
+              <p>humidity</p>
+            </div>
+          </div>
+          <div class="col flex items-center text-left">
+            <img src="images/wind.png" alt="wind" class="w-12 mr-2.5"/>
+            <div>
+              <p class="wind text-[28px] mt-1.5">15km</p>
+              <p>Wind speed</p>
+            </div>
+          </div>
+          <div class="col flex items-center text-left">
+            <img src="images/high-temperature.png" alt="wind" class="w-12 mr-2.5"/>
+            <div>
+              <p class="max-temp text-[28px] mt-1.5">15km</p>
+              <p>Max temp</p>
+            </div>
+          </div>
+          <div class="col flex items-center text-left
+">
+            <img src="images/cold.png" alt="wind" class="w-12 mr-2.5"/>
+            <div>
+              <p class="min-temp text-[28px] mt-1.5">15km</p>
+              <p>Min temp</p>
+            </div>
+          </div>
+          <div class="col flex items-center text-left w-full justify-center">
+            <img src="images/thumbs-up.png" alt="wind" class="w-12 mr-2.5"/>
+            <div>
+              <p class="feel-like text-[28px] mt-1.5">15km</p>
+              <p>Feel like</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
